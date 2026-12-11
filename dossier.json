@@ -1,10 +1,10 @@
 {
   "competition": "u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
-  "title": "Coast Guard on Hold at 1%",
-  "entry_txt": "At 1% I texted my mom \"Don't worry, I'm\" and my phone died. She's already on hold with the Coast Guard.",
-  "chars": 103,
-  "bytes": 103,
-  "deterministic_sha256": "49bc68ffca11fafcbec1cb25cb28767106e971d012413333e6078aaf3f75d243",
+  "title": "OMW Meets OM",
+  "entry_txt": "At 1% I texted \"omw\" and the phone died after \"om\", so my friend now thinks I'm meditating instead of late.",
+  "chars": 107,
+  "bytes": 107,
+  "deterministic_sha256": "c8c0d8112f24ef4466cbbe27cd60504733eeebc3a6c464a2027191d9c3e55c16",
   "entrypoint": "main.ts",
   "runtime": "node22"
 }

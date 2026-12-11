@@ -1,8 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The whole job: write one joke about a phone dying at 1% to /output/entry.txt.
+// The text is a constant (no randomness, clock, or network), so every run writes the same bytes.
 const ONE_LINE_JOKE =
-  'At 1% I texted my mom "Don\'t worry, I\'m" and my phone died. She\'s already on hold with the Coast Guard.';
+  'At 1% I texted "omw" and the phone died after "om", so my friend now thinks I\'m meditating instead of late.';
 
 function assertGateCompliant(text: string): void {
   const charCount = [...text].length;
