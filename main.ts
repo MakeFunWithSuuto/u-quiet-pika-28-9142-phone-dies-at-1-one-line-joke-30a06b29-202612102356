@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ONE_LINE_JOKE =
-  'At 1%, I dimmed my phone to text "I\'m outside," and it spent its dying breath telling me my screen time was up 14%.';
+  'At 1% I texted my mom "Don\'t worry, I\'m" and my phone died. She\'s already on hold with the Coast Guard.';
 
 function assertGateCompliant(text: string): void {
   const charCount = [...text].length;

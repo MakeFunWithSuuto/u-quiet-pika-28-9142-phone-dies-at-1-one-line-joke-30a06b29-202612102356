@@ -1,10 +1,10 @@
 {
   "competition": "u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
-  "title": "Screen Time Up 14% at 1%",
-  "entry_txt": "At 1%, I dimmed my phone to text \"I'm outside,\" and it spent its dying breath telling me my screen time was up 14%.",
-  "chars": 115,
-  "bytes": 115,
-  "deterministic_sha256": "a4a07e77eabb35b6eabfdcbffcbec71be4a4a80b165bb557c5d3114166aed7de",
+  "title": "Coast Guard on Hold at 1%",
+  "entry_txt": "At 1% I texted my mom \"Don't worry, I'm\" and my phone died. She's already on hold with the Coast Guard.",
+  "chars": 103,
+  "bytes": 103,
+  "deterministic_sha256": "49bc68ffca11fafcbec1cb25cb28767106e971d012413333e6078aaf3f75d243",
   "entrypoint": "main.ts",
   "runtime": "node22"
 }
