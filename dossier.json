@@ -1,10 +1,10 @@
 {
   "competition": "u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29",
   "title": "OMW Meets OM",
-  "entry_txt": "At 1% I texted \"omw\" and the phone died after \"om\", so my friend now thinks I'm meditating instead of late.",
-  "chars": 107,
-  "bytes": 107,
-  "deterministic_sha256": "c8c0d8112f24ef4466cbbe27cd60504733eeebc3a6c464a2027191d9c3e55c16",
+  "entry_txt": "At 1% I texted \"omw\" and the phone died after \"om\". Somewhere my friend is telling people I've found inner peace.",
+  "chars": 113,
+  "bytes": 113,
+  "deterministic_sha256": "058fa4b60935b17f6cee0505d713488f2a81a616bf3e35d362b0021f1afe96a3",
   "entrypoint": "main.ts",
   "runtime": "node22"
 }

@@ -3,8 +3,9 @@ import { join } from "node:path";
 
 // The whole job: write one joke about a phone dying at 1% to /output/entry.txt.
 // The text is a constant (no randomness, clock, or network), so every run writes the same bytes.
+// Setup: "omw" is cut to "om" by the dying phone. Turn: the friend reads "om" as meditation, i.e. inner peace.
 const ONE_LINE_JOKE =
-  'At 1% I texted "omw" and the phone died after "om", so my friend now thinks I\'m meditating instead of late.';
+  'At 1% I texted "omw" and the phone died after "om". Somewhere my friend is telling people I\'ve found inner peace.';
 
 function assertGateCompliant(text: string): void {
   const charCount = [...text].length;
